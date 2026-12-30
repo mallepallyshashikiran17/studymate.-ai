@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyMate AI — Turn Notes into Learning</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">📚 StudyMate <span>AI</span></div>
+    <nav>
+      <a href="#tool">Try it</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Turn your notes into <span class="accent">learning</span></h1>
+      <p>Paste your study notes and get a clear summary, key points, and quiz questions in seconds.</p>
+    </section>
+
+    <section class="tool" id="tool">
+      <label for="notes">Your notes</label>
+      <textarea id="notes" rows="9" placeholder="Paste your notes here… For example, a paragraph from your ML, DBMS or OS class."></textarea>
+      <div class="actions">
+        <button id="btn-summary" class="primary">Summarise</button>
+        <button id="btn-keypoints">Key Points</button>
+        <button id="btn-quiz">Quiz Me</button>
+        <button id="btn-clear" class="ghost">Clear</button>
+      </div>
+      <div id="output" class="output" aria-live="polite">
+        <p class="placeholder">Your result will appear here.</p>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <article>
+        <h3>✂️ Smart Summary</h3>
+        <p>Long notes become a short, clear summary you can revise quickly before exams.</p>
+      </article>
+      <article>
+        <h3>⭐ Key Points</h3>
+        <p>The most important ideas are pulled out as simple bullet points.</p>
+      </article>
+      <article>
+        <h3>❓ Quiz Questions</h3>
+        <p>Practice questions from your own notes, so you can test yourself anytime.</p>
+      </article>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About this project</h2>
+      <p>StudyMate AI is built by Shashikiran Mallepally, a Computer Science student interested in AI and machine learning. It combines web development with AI concepts to help students revise smarter.</p>
+    </section>
+  </main>
+
+  <footer>Built by Shashikiran Mallepally · StudyMate AI</footer>
+  <script src="script.js"></script>
+</body>
+</html>
